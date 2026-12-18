@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD013 MD033 MD041 -->
+
 <div align="center">
   <h2>Hi, I'm Ionuț 👋</h2>
   <p>
@@ -18,7 +20,7 @@
 
 ### Tech Stack
 
-**Languages**
+#### Languages
 
 ![C# / .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-1a1b27?style=flat-square&logo=dotnet&logoColor=7aa2f7)
 ![C / C++](https://img.shields.io/badge/C%20%2F%20C%2B%2B-1a1b27?style=flat-square&logo=cplusplus&logoColor=bb9af7)
@@ -29,7 +31,7 @@
 ![Dart](https://img.shields.io/badge/Dart-1a1b27?style=flat-square&logo=dart&logoColor=7dcfff)
 ![SQL](https://img.shields.io/badge/SQL-1a1b27?style=flat-square&logoColor=9ece6a)
 
-**Frameworks**
+#### Frameworks
 
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-1a1b27?style=flat-square&logo=dotnet&logoColor=7aa2f7)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1a1b27?style=flat-square&logo=springboot&logoColor=9ece6a)
@@ -38,7 +40,7 @@
 ![Flutter](https://img.shields.io/badge/Flutter-1a1b27?style=flat-square&logo=flutter&logoColor=7dcfff)
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-1a1b27?style=flat-square&logo=apachekafka&logoColor=7aa2f7)
 
-**Systems & Tools**
+#### Systems & Tools
 
 ![Docker](https://img.shields.io/badge/Docker-1a1b27?style=flat-square&logo=docker&logoColor=7aa2f7)
 ![Linux](https://img.shields.io/badge/Linux-1a1b27?style=flat-square&logo=linux&logoColor=9ece6a)
@@ -74,11 +76,13 @@
 > 📂 **Browse by list:** [Personal Projects](https://github.com/stars/Ionut-Valeriu/lists/personal-projects) · [Hackathons](https://github.com/stars/Ionut-Valeriu/lists/hackathons) · [Faculty Courses](https://github.com/stars/Ionut-Valeriu/lists/faculty-courses) · [Contributions](https://github.com/stars/Ionut-Valeriu/lists/contributions)
 
 #### Full-Stack & Backend
+
 - **[City-Hero](https://github.com/Ionut-Valeriu/City-Hero)** — Gamified civic platform for reporting, crowdsourcing validation, and tracking urban issues (`ASP.NET Core` · `Flutter` · `SQL Server` · `Docker`)
 - **[Diet-Up](https://github.com/Ionut-Valeriu/Diet-Up)** — Full-stack nutrition and diet management web application (`C# / .NET` · `Angular`)
 - **[Investi-Hub](https://github.com/Ionut-Valeriu/Investi-Hub)** — Containerized full-stack investment web platform (`Spring Boot` · `React` · `Docker`)
 
 #### Systems, C++ & Embedded
+
 - **[PokeRatz](https://github.com/Ionut-Valeriu/PokeRatz)** — Custom 2D game engine and creature-collector game built from scratch (`C++` · `CMake`)
 - **[Distributed-Systems-Labs](https://github.com/Ionut-Valeriu/Distributed-Systems-Labs)** — Leader election, fault tolerance, logical clocks, and IPC implementations (`Go`)
 - **[Matrix-Maze-Game](https://github.com/Ionut-Valeriu/Matrix-Maze-Game)** — Hardware maze/platformer game with joystick controls on LCD/LED displays (`C++` · `Arduino`)
